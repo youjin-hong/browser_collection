@@ -1,7 +1,7 @@
 {
   "meta": {
-    "bcdVersion": "8.1.10",
-    "generatedAt": "2026-11-23T17:53:29.241Z"
+    "bcdVersion": "8.1.11",
+    "generatedAt": "2026-11-30T18:56:19.260Z"
   },
   "browsers": [
     {
@@ -1128,6 +1128,15 @@
           "index": 126,
           "release_date": "2026-10-22",
           "release_notes": "https://bun.com/blog/release-notes/bun-v1.4.4",
+          "status": "retired"
+        },
+        {
+          "version": "1.4.5",
+          "engine": "WebKit",
+          "engine_version": "627.1.4",
+          "index": 127,
+          "release_date": "2026-11-19",
+          "release_notes": "https://bun.com/blog/release-notes/bun-v1.4.5",
           "status": "current"
         }
       ]
@@ -5180,7 +5189,7 @@
           "index": 84,
           "release_date": "2026-11-05",
           "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/157",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "158",
@@ -5189,7 +5198,7 @@
           "index": 85,
           "release_date": "2026-11-19",
           "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/158",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "159",
@@ -5198,7 +5207,7 @@
           "index": 86,
           "release_date": "2026-12-10",
           "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/159",
-          "status": "nightly"
+          "status": "beta"
         },
         {
           "version": "160",
@@ -5206,6 +5215,14 @@
           "engine_version": "160",
           "index": 87,
           "release_date": "2027-01-07",
+          "status": "nightly"
+        },
+        {
+          "version": "161",
+          "engine": "Blink",
+          "engine_version": "161",
+          "index": 88,
+          "release_date": "2027-01-21",
           "status": "planned"
         }
       ]
@@ -6684,7 +6701,7 @@
           "index": 162,
           "release_date": "2026-11-10",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/160",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "161",
@@ -6693,7 +6710,7 @@
           "index": 163,
           "release_date": "2026-11-24",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/161",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "162",
@@ -6702,7 +6719,7 @@
           "index": 164,
           "release_date": "2026-12-08",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/162",
-          "status": "nightly"
+          "status": "beta"
         },
         {
           "version": "163",
@@ -6711,6 +6728,15 @@
           "index": 165,
           "release_date": "2027-01-12",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/163",
+          "status": "nightly"
+        },
+        {
+          "version": "164",
+          "engine": "Gecko",
+          "engine_version": "164",
+          "index": 166,
+          "release_date": "2027-01-26",
+          "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/164",
           "status": "planned"
         }
       ]
@@ -8018,7 +8044,7 @@
           "index": 143,
           "release_date": "2026-11-10",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/160",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "161",
@@ -8027,7 +8053,7 @@
           "index": 144,
           "release_date": "2026-11-24",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/161",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "162",
@@ -8036,7 +8062,7 @@
           "index": 145,
           "release_date": "2026-12-08",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/162",
-          "status": "nightly"
+          "status": "beta"
         },
         {
           "version": "163",
@@ -8045,6 +8071,15 @@
           "index": 146,
           "release_date": "2027-01-12",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/163",
+          "status": "nightly"
+        },
+        {
+          "version": "164",
+          "engine": "Gecko",
+          "engine_version": "164",
+          "index": 147,
+          "release_date": "2027-01-26",
+          "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/164",
           "status": "planned"
         }
       ]
