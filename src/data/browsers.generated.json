@@ -1,7 +1,7 @@
 {
   "meta": {
-    "bcdVersion": "8.1.11",
-    "generatedAt": "2026-11-30T18:56:19.260Z"
+    "bcdVersion": "8.1.12",
+    "generatedAt": "2026-12-07T18:59:28.038Z"
   },
   "browsers": [
     {
@@ -4344,10 +4344,19 @@
           "status": "retired"
         },
         {
+          "version": "2.6.6",
+          "engine": "V8",
+          "engine_version": "14.2",
+          "index": 56,
+          "release_date": "2026-01-22",
+          "release_notes": "https://github.com/denoland/deno/releases/tag/v2.6.6",
+          "status": "retired"
+        },
+        {
           "version": "2.6.7",
           "engine": "V8",
           "engine_version": "14.5",
-          "index": 56,
+          "index": 57,
           "release_date": "2026-01-29",
           "release_notes": "https://github.com/denoland/deno/releases/tag/v2.6.7",
           "status": "retired"
@@ -4356,7 +4365,7 @@
           "version": "2.7",
           "engine": "V8",
           "engine_version": "14.5",
-          "index": 57,
+          "index": 58,
           "release_date": "2026-02-25",
           "release_notes": "https://deno.com/blog/v2.7",
           "status": "retired"
@@ -4365,7 +4374,7 @@
           "version": "2.7.2",
           "engine": "V8",
           "engine_version": "14.6",
-          "index": 58,
+          "index": 59,
           "release_date": "2026-03-03",
           "release_notes": "https://github.com/denoland/deno/releases/tag/v2.7.2",
           "status": "retired"
@@ -4374,7 +4383,7 @@
           "version": "2.7.6",
           "engine": "V8",
           "engine_version": "14.6",
-          "index": 59,
+          "index": 60,
           "release_date": "2026-03-18",
           "release_notes": "https://github.com/denoland/deno/releases/tag/v2.7.6",
           "status": "retired"
@@ -4383,7 +4392,7 @@
           "version": "2.7.8",
           "engine": "V8",
           "engine_version": "14.7",
-          "index": 60,
+          "index": 61,
           "release_date": "2026-03-25",
           "release_notes": "https://github.com/denoland/deno/releases/tag/v2.7.8",
           "status": "retired"
@@ -4392,7 +4401,7 @@
           "version": "2.7.14",
           "engine": "V8",
           "engine_version": "14.7",
-          "index": 61,
+          "index": 62,
           "release_date": "2026-04-28",
           "release_notes": "https://github.com/denoland/deno/releases/tag/v2.7.14",
           "status": "retired"
@@ -4401,16 +4410,25 @@
           "version": "2.8",
           "engine": "V8",
           "engine_version": "14.9",
-          "index": 62,
+          "index": 63,
           "release_date": "2026-05-22",
           "release_notes": "https://deno.com/blog/v2.8",
+          "status": "retired"
+        },
+        {
+          "version": "2.8.2",
+          "engine": "V8",
+          "engine_version": "14.9",
+          "index": 64,
+          "release_date": "2026-06-03",
+          "release_notes": "https://github.com/denoland/deno/releases/tag/v2.8.2",
           "status": "retired"
         },
         {
           "version": "2.9",
           "engine": "V8",
           "engine_version": "14.9",
-          "index": 63,
+          "index": 65,
           "release_date": "2026-06-25",
           "release_notes": "https://deno.com/blog/v2.9",
           "status": "current"
@@ -9685,10 +9703,19 @@
           "status": "retired"
         },
         {
+          "version": "40.2",
+          "engine": "Blink",
+          "engine_version": "138",
+          "index": 42,
+          "release_date": "2025-09-21",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/40.2/",
+          "status": "retired"
+        },
+        {
           "version": "41.0",
           "engine": "Blink",
           "engine_version": "140",
-          "index": 42,
+          "index": 43,
           "release_date": "2025-10-21",
           "release_notes": "https://developers.meta.com/horizon/downloads/package/browser/41.0/",
           "status": "retired"
@@ -9697,9 +9724,81 @@
           "version": "42.0",
           "engine": "Blink",
           "engine_version": "142",
-          "index": 43,
+          "index": 44,
           "release_date": "2026-01-26",
           "release_notes": "https://developers.meta.com/horizon/downloads/package/browser/42.0/",
+          "status": "retired"
+        },
+        {
+          "version": "144.0",
+          "engine": "Blink",
+          "engine_version": "144",
+          "index": 45,
+          "release_date": "2026-02-03",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/144.0/",
+          "status": "retired"
+        },
+        {
+          "version": "146.0",
+          "engine": "Blink",
+          "engine_version": "146",
+          "index": 46,
+          "release_date": "2026-04-21",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/146.0/",
+          "status": "retired"
+        },
+        {
+          "version": "149.1",
+          "engine": "Blink",
+          "engine_version": "149",
+          "index": 47,
+          "release_date": "2026-07-27",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/149.1/",
+          "status": "retired"
+        },
+        {
+          "version": "150.1",
+          "engine": "Blink",
+          "engine_version": "150",
+          "index": 48,
+          "release_date": "2026-08-28",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/150.1/",
+          "status": "retired"
+        },
+        {
+          "version": "152.1",
+          "engine": "Blink",
+          "engine_version": "152",
+          "index": 49,
+          "release_date": "2026-10-02",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/152.1/",
+          "status": "retired"
+        },
+        {
+          "version": "154.0",
+          "engine": "Blink",
+          "engine_version": "154",
+          "index": 50,
+          "release_date": "2026-10-14",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/154.0/",
+          "status": "retired"
+        },
+        {
+          "version": "156.0",
+          "engine": "Blink",
+          "engine_version": "156",
+          "index": 51,
+          "release_date": "2026-11-13",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/156.0/",
+          "status": "retired"
+        },
+        {
+          "version": "157.0",
+          "engine": "Blink",
+          "engine_version": "157",
+          "index": 52,
+          "release_date": "2026-11-18",
+          "release_notes": "https://developers.meta.com/vr/downloads/package/browser/157.0/",
           "status": "current"
         }
       ]
@@ -11053,20 +11152,29 @@
           "index": 152,
           "release_date": "2026-11-10",
           "release_notes": "https://blogs.opera.com/desktop/2026/11/opera-140-stable/",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "141",
           "engine": "Blink",
           "engine_version": "158",
           "index": 153,
-          "status": "beta"
+          "release_date": "2026-11-27",
+          "release_notes": "https://blogs.opera.com/desktop/2026/11/opera-141-stable/",
+          "status": "current"
         },
         {
           "version": "142",
           "engine": "Blink",
           "engine_version": "159",
           "index": 154,
+          "status": "beta"
+        },
+        {
+          "version": "143",
+          "engine": "Blink",
+          "engine_version": "160",
+          "index": 155,
           "status": "nightly"
         }
       ]
