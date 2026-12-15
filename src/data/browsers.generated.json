@@ -1,7 +1,7 @@
 {
   "meta": {
-    "bcdVersion": "8.1.12",
-    "generatedAt": "2026-12-07T18:59:28.038Z"
+    "bcdVersion": "8.1.13",
+    "generatedAt": "2026-12-15T01:17:59.529Z"
   },
   "browsers": [
     {
@@ -2561,7 +2561,7 @@
           "index": 156,
           "release_date": "2026-11-17",
           "release_notes": "https://chromestatus.com/release-notes/158",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "159",
@@ -2570,7 +2570,7 @@
           "index": 157,
           "release_date": "2026-12-08",
           "release_notes": "https://chromestatus.com/release-notes/159",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "160",
@@ -2579,14 +2579,23 @@
           "index": 158,
           "release_date": "2027-01-05",
           "release_notes": "https://chromestatus.com/release-notes/160",
-          "status": "nightly"
+          "status": "beta"
         },
         {
           "version": "161",
           "engine": "Blink",
           "engine_version": "161",
           "index": 159,
+          "release_date": "2027-01-19",
           "release_notes": "https://chromestatus.com/release-notes/161",
+          "status": "nightly"
+        },
+        {
+          "version": "162",
+          "engine": "Blink",
+          "engine_version": "162",
+          "index": 160,
+          "release_notes": "https://chromestatus.com/release-notes/162",
           "status": "planned"
         }
       ]
@@ -3802,7 +3811,7 @@
           "index": 133,
           "release_date": "2026-11-17",
           "release_notes": "https://chromestatus.com/release-notes/158",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "159",
@@ -3811,7 +3820,7 @@
           "index": 134,
           "release_date": "2026-12-08",
           "release_notes": "https://chromestatus.com/release-notes/159",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "160",
@@ -3820,14 +3829,23 @@
           "index": 135,
           "release_date": "2027-01-05",
           "release_notes": "https://chromestatus.com/release-notes/160",
-          "status": "nightly"
+          "status": "beta"
         },
         {
           "version": "161",
           "engine": "Blink",
           "engine_version": "161",
           "index": 136,
+          "release_date": "2027-01-19",
           "release_notes": "https://chromestatus.com/release-notes/161",
+          "status": "nightly"
+        },
+        {
+          "version": "162",
+          "engine": "Blink",
+          "engine_version": "162",
+          "index": 137,
+          "release_notes": "https://chromestatus.com/release-notes/162",
           "status": "planned"
         }
       ]
@@ -6728,7 +6746,7 @@
           "index": 163,
           "release_date": "2026-11-24",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/161",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "162",
@@ -6737,7 +6755,7 @@
           "index": 164,
           "release_date": "2026-12-08",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/162",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "163",
@@ -6746,7 +6764,7 @@
           "index": 165,
           "release_date": "2027-01-12",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/163",
-          "status": "nightly"
+          "status": "beta"
         },
         {
           "version": "164",
@@ -6755,6 +6773,15 @@
           "index": 166,
           "release_date": "2027-01-26",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/164",
+          "status": "nightly"
+        },
+        {
+          "version": "165",
+          "engine": "Gecko",
+          "engine_version": "165",
+          "index": 167,
+          "release_date": "2027-02-09",
+          "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/165",
           "status": "planned"
         }
       ]
@@ -8071,7 +8098,7 @@
           "index": 144,
           "release_date": "2026-11-24",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/161",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "162",
@@ -8080,7 +8107,7 @@
           "index": 145,
           "release_date": "2026-12-08",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/162",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "163",
@@ -8089,7 +8116,7 @@
           "index": 146,
           "release_date": "2027-01-12",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/163",
-          "status": "nightly"
+          "status": "beta"
         },
         {
           "version": "164",
@@ -8098,6 +8125,15 @@
           "index": 147,
           "release_date": "2027-01-26",
           "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/164",
+          "status": "nightly"
+        },
+        {
+          "version": "165",
+          "engine": "Gecko",
+          "engine_version": "165",
+          "index": 148,
+          "release_date": "2027-02-09",
+          "release_notes": "https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/165",
           "status": "planned"
         }
       ]
@@ -11161,20 +11197,29 @@
           "index": 153,
           "release_date": "2026-11-27",
           "release_notes": "https://blogs.opera.com/desktop/2026/11/opera-141-stable/",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "142",
           "engine": "Blink",
           "engine_version": "159",
           "index": 154,
-          "status": "beta"
+          "release_date": "2026-12-07",
+          "release_notes": "https://blogs.opera.com/desktop/2026/12/opera-142-stable/",
+          "status": "current"
         },
         {
           "version": "143",
           "engine": "Blink",
           "engine_version": "160",
           "index": 155,
+          "status": "beta"
+        },
+        {
+          "version": "144",
+          "engine": "Blink",
+          "engine_version": "161",
+          "index": 156,
           "status": "nightly"
         }
       ]
@@ -12559,7 +12604,7 @@
         {
           "version": "27.3",
           "engine": "WebKit",
-          "engine_version": "626.1.17",
+          "engine_version": "626.1.29",
           "index": 63,
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes",
           "status": "beta"
@@ -13099,7 +13144,7 @@
         {
           "version": "27.3",
           "engine": "WebKit",
-          "engine_version": "626.1.17",
+          "engine_version": "626.1.29",
           "index": 60,
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes",
           "status": "beta"
@@ -14209,7 +14254,7 @@
           "engine_version": "103",
           "index": 73,
           "release_date": "2022-06-21",
-          "release_notes": "https://chromereleases.googleblog.com/2022/05/chrome-for-android-update_01678544884.html",
+          "release_notes": "https://chromereleases.googleblog.com/2022/06/chrome-for-android-update_01675415440.html",
           "status": "retired"
         },
         {
@@ -14334,6 +14379,7 @@
           "engine_version": "117",
           "index": 87,
           "release_date": "2023-09-12",
+          "release_notes": "https://chromereleases.googleblog.com/2023/09/chrome-for-android-update_01794690103.html",
           "status": "retired"
         },
         {
@@ -14703,7 +14749,7 @@
           "index": 128,
           "release_date": "2026-11-17",
           "release_notes": "https://chromestatus.com/release-notes/158",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "159",
@@ -14712,7 +14758,7 @@
           "index": 129,
           "release_date": "2026-12-08",
           "release_notes": "https://chromestatus.com/release-notes/159",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "160",
@@ -14721,14 +14767,23 @@
           "index": 130,
           "release_date": "2027-01-05",
           "release_notes": "https://chromestatus.com/release-notes/160",
-          "status": "nightly"
+          "status": "beta"
         },
         {
           "version": "161",
           "engine": "Blink",
           "engine_version": "161",
           "index": 131,
+          "release_date": "2027-01-19",
           "release_notes": "https://chromestatus.com/release-notes/161",
+          "status": "nightly"
+        },
+        {
+          "version": "162",
+          "engine": "Blink",
+          "engine_version": "162",
+          "index": 132,
+          "release_notes": "https://chromestatus.com/release-notes/162",
           "status": "planned"
         }
       ]
@@ -15266,7 +15321,7 @@
         {
           "version": "27.3",
           "engine": "WebKit",
-          "engine_version": "626.1.17",
+          "engine_version": "626.1.29",
           "index": 60,
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes",
           "status": "beta"
