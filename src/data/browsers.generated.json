@@ -1,7 +1,7 @@
 {
   "meta": {
-    "bcdVersion": "8.1.13",
-    "generatedAt": "2026-12-15T01:17:59.529Z"
+    "bcdVersion": "8.1.14",
+    "generatedAt": "2026-12-21T14:51:07.843Z"
   },
   "browsers": [
     {
@@ -5234,7 +5234,7 @@
           "index": 85,
           "release_date": "2026-11-19",
           "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/158",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "159",
@@ -5243,7 +5243,7 @@
           "index": 86,
           "release_date": "2026-12-10",
           "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/159",
-          "status": "beta"
+          "status": "current"
         },
         {
           "version": "160",
@@ -5251,7 +5251,8 @@
           "engine_version": "160",
           "index": 87,
           "release_date": "2027-01-07",
-          "status": "nightly"
+          "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/160",
+          "status": "beta"
         },
         {
           "version": "161",
@@ -5259,6 +5260,14 @@
           "engine_version": "161",
           "index": 88,
           "release_date": "2027-01-21",
+          "status": "nightly"
+        },
+        {
+          "version": "162",
+          "engine": "Blink",
+          "engine_version": "162",
+          "index": 89,
+          "release_date": "2027-02-04",
           "status": "planned"
         }
       ]
@@ -12033,6 +12042,15 @@
           "index": 90,
           "release_date": "2026-11-18",
           "release_notes": "https://forums.opera.com/topic/90033/opera-for-android-104",
+          "status": "retired"
+        },
+        {
+          "version": "105",
+          "engine": "Blink",
+          "engine_version": "158",
+          "index": 91,
+          "release_date": "2026-12-15",
+          "release_notes": "https://forums.opera.com/topic/90233/opera-for-android-105",
           "status": "current"
         }
       ]
@@ -12599,14 +12617,23 @@
           "index": 62,
           "release_date": "2026-10-26",
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_2-release-notes",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "27.3",
           "engine": "WebKit",
-          "engine_version": "626.1.29",
+          "engine_version": "626.1.17",
           "index": 63,
+          "release_date": "2026-12-14",
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes",
+          "status": "current"
+        },
+        {
+          "version": "27.4",
+          "engine": "WebKit",
+          "engine_version": "626.2.3",
+          "index": 64,
+          "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_4-release-notes",
           "status": "beta"
         }
       ]
@@ -13139,14 +13166,23 @@
           "index": 59,
           "release_date": "2026-10-26",
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_2-release-notes",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "27.3",
           "engine": "WebKit",
-          "engine_version": "626.1.29",
+          "engine_version": "626.1.17",
           "index": 60,
+          "release_date": "2026-12-14",
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes",
+          "status": "current"
+        },
+        {
+          "version": "27.4",
+          "engine": "WebKit",
+          "engine_version": "626.2.3",
+          "index": 61,
+          "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_4-release-notes",
           "status": "beta"
         }
       ]
@@ -15316,14 +15352,23 @@
           "index": 59,
           "release_date": "2026-10-26",
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_2-release-notes",
-          "status": "current"
+          "status": "retired"
         },
         {
           "version": "27.3",
           "engine": "WebKit",
-          "engine_version": "626.1.29",
+          "engine_version": "626.1.17",
           "index": 60,
+          "release_date": "2026-12-14",
           "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes",
+          "status": "current"
+        },
+        {
+          "version": "27.4",
+          "engine": "WebKit",
+          "engine_version": "626.2.3",
+          "index": 61,
+          "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_4-release-notes",
           "status": "beta"
         }
       ]
